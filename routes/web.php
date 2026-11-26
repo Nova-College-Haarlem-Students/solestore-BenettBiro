@@ -18,6 +18,6 @@ Route::get('/contact', function () {
 });
 
 Route::get('/brands', [BrandController::class, 'index']);
-Route::get('/brands/{id}', [BrandController::class, 'show']);
+Route::get('/brands/{brand}', [BrandController::class, 'show']);
 Route::get('/sneakers', [sneakerController::class, 'sneakers']);
-Route::get('/sneakers/{id}', [sneakerController::class, 'show']);
+Route::get('/sneakers/{sneaker}', [sneakerController::class, 'show']);

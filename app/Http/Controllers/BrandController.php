@@ -12,10 +12,11 @@ class BrandController extends Controller
 
         return view('categories.index', compact('brands'));
     }
-    public function show($id)
+    public function show(Brand $brand)
     {
-        $brands = Brand::findOrFail($id);
-        return view('brands.show', compact('brands'));
+     $brand->load('sneakers');
+       
+    return view('brands.show', compact('brand'));
     }
     
 }

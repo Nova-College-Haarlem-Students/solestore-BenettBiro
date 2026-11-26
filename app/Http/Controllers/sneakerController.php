@@ -9,14 +9,15 @@ class sneakerController extends Controller
 {
   public function sneakers()
 {
-    $sneakers = Sneaker::all();
+    $sneakers= Sneaker::with('brand')->get();
     return view('categories.sneakers', compact('sneakers'));
 }
-   public function show($id)
+   public function show(Sneaker $sneaker)
     {
-        $sneakers = Sneaker::findOrFail($id);
-        return view('categories.show', compact('sneakers'));
+     $sneaker->load('brand');
+    return view('categories.show', compact('sneaker'));
     }
     
+
 }
 

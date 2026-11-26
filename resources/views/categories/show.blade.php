@@ -3,14 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{{ $sneakers->name }}</title>
+    <title>{{ $sneaker->name }}</title>
 </head>
 <body>
-    <h1>{{ $sneakers->name }}</h1>
-    <p>Colorway: {{ $sneakers->colorway }}</p>
-    <p>Releasejaar: {{ $sneakers->release_year }}</p>
-    <p>Merk: {{ $sneakers->brand->name }}</p>
-    <p>{{ $sneakers->description }}</p>
+    <h1>{{ $sneaker->name }}</h1>
+    <p>Colorway: {{ $sneaker->colorway }}</p>
+    <p>Releasejaar: {{ $sneaker->release_year }}</p>
+    <p>Merk: {{ $sneaker->brand->name }}</p>
+    <p>{{ $sneaker->description }}</p>
 
     <a href="/sneakers">← Terug naar alle sneakers</a>
 </body>

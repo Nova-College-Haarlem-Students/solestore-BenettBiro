@@ -1,15 +1,21 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{{ $brands->name }}</title>
-</head>
-<body>
-    <h1>{{ $brands->name }}</h1>
-    <p>{{ $brands->description }}</p>
-    <p>Country: {{ $brands->country }}</p>
 
-    <a href="/brands">← Back to all brands</a>
 </body>
 </html>
+<x-layout title="Merk detail">
+    <h1>{{ $brand->name }}</h1>
+    <p>{{ $brand->description }}</p>
+    <h2>Sneakers in dit merk</h2>
+
+    @if($brand->sneakers->isEmpty())
+        <p>Er zijn nog geen sneakers in dit merk.</p>
+    @else
+        <ul>
+            @foreach($brand->sneakers as $sneaker)
+                <li>
+                    <a href="/sneakers/{{ $sneaker->id }}">{{ $sneaker->name }}</a>
+                </li>
+            @endforeach
+        </ul>
+    @endif
+    <a href="/brands">Terug naar alle merken</a>
+</x-layout>
