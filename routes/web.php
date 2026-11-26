@@ -5,7 +5,7 @@ use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\BrandController;
 
 
-Route::get('/', function () {
+Route::get('/home', function () {
     return view('welcome');
 });
 
