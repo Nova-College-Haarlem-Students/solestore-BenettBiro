@@ -27,6 +27,7 @@ class DatabaseSeeder extends Seeder
             BrandSeeder::class,
              SneakerSeeder::class,
              PricesSeeder::class,
+             ReviewsSeeder::class,
 
         ]);
     }

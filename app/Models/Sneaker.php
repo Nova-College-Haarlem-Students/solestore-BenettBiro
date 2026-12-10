@@ -12,4 +12,8 @@ class Sneaker extends Model
     {
         return $this->belongsTo(Brand::class);
     }
+    public function prices()
+{
+    return $this->hasMany(Price::class);
+}
 }
