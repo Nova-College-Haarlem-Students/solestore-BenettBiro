@@ -30,6 +30,7 @@ class DatabaseSeeder extends Seeder
              PricesSeeder::class,
              ReviewSeeder::class,
              OrdersSeeder::class,
+             RolesSeeder::class,
 
         ]);
     }
