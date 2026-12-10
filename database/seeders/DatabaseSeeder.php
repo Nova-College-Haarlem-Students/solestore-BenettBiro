@@ -7,6 +7,7 @@ use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
 
 
+
 class DatabaseSeeder extends Seeder
 {
     use WithoutModelEvents;
@@ -27,7 +28,8 @@ class DatabaseSeeder extends Seeder
             BrandSeeder::class,
              SneakerSeeder::class,
              PricesSeeder::class,
-             ReviewsSeeder::class,
+             ReviewSeeder::class,
+             OrdersSeeder::class,
 
         ]);
     }

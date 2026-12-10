@@ -7,7 +7,7 @@ use App\Models\Sneaker;
 use App\Models\User;
 use Illuminate\Database\Seeder;
 
-class ReviewsSeeder extends Seeder
+class ReviewSeeder extends Seeder
 {
     public function run(): void
     {
