@@ -6,6 +6,7 @@ use App\Models\User;
 use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
 
+
 class DatabaseSeeder extends Seeder
 {
     use WithoutModelEvents;
@@ -25,6 +26,7 @@ class DatabaseSeeder extends Seeder
         $this->call([
             BrandSeeder::class,
              SneakerSeeder::class,
+             PricesSeeder::class,
 
         ]);
     }

@@ -10,7 +10,7 @@ class BrandController extends Controller
     {
         $brands = Brand::all();
 
-        return view('categories.index', compact('brands'));
+        return view('brands.index', compact('brands'));
     }
     public function show(Brand $brand)
     {

@@ -1,4 +1,4 @@
-@props(['title' => 'Spelshop'])
+@props(['title' => 'Solestore'])
 
 <!DOCTYPE html>
 <html lang="nl">
