@@ -9,7 +9,7 @@
 </head>
 <body>
     <header>
-        <h1>Spelshop</h1>
+        <h1>Solestore</h1>
         <nav>
             <a href="/">Home</a>
             <a href="/brands">Merken</a>
